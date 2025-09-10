@@ -1,0 +1,184 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Bootstrap - JQuery</title>
+        <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.1.3/css/bootstrap.min.css">
+        <link rel="stylesheet" href="css/estilo.css">
+    </head>
+    <body>
+        <nav class="navbar navbar-expand-lg navbar-dark mb-4" style="background-color: #0f1868;" data-bs-theme="light">
+            <a class="navbar-brand" href="index.html">K&M</a>
+            <button
+                class="navbar-toggler"
+                type="button"
+                data-toggle="collapse"
+                data-target="#navbarNav"
+                aria-controls="navbarNav"
+                aria-expanded="false"
+                aria-label="Alterna navegação"
+            >
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="sobre.html">Sobre</a>
+                    </li>
+                    <li class="nav-item active">
+                        <a class="nav-link" href="contato.html">Contato</a>
+                    </li>
+                    <li class="nav-item">
+                    <a class="nav-link" href="campeonatos.html">Campeonatos</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="parceiros.html">Parceiros</a>
+                </li>
+                <li class="nav-item"><a class="nav-link" href="curriculo.html">Currículo</a></li>
+                </ul>
+            </div>
+        </nav>
+
+<nav aria-label="breadcrumb">
+  <ol class="breadcrumb">
+    <li class="breadcrumb-item"><a href="index.html">Home</a></li>
+    <li class="breadcrumb-item"><a href="sobre.html">Sobre</a></li>
+    <li class="breadcrumb-item active" aria-current="page">Contato</li>
+    <li class="breadcrumb-item"><a href="campeonatos.html">Campeonatos</a></li>
+    <li class="breadcrumb-item"><a href="parceiros.html">Parceiros</a></li>
+    <li class="breadcrumb-item"><a href="curriculo.html">Currículo</a></li>
+  </ol>
+</nav>
+
+<div class="container mt-5">
+  <form id="formularioCurriculo">
+    
+    <h2>Informações Pessoais</h2>
+    <div class="form-group">
+      <label for="var_nome">Nome Completo</label>
+      <input type="text" class="form-control" id="var_nome" placeholder="Seu nome" maxlength="100" minlength="10" required>
+    </div>
+
+    <div class="form-group">
+      <label for="var_titulo">Título Profissional</label>
+      <input type="text" class="form-control" id="var_titulo" placeholder="Sua profissão" maxlength="100" minlength="10" required>
+    </div>
+
+    <div class="form-group">
+      <label for="var_email">E-mail</label>
+      <div class="input-group">
+        <div class="input-group-prepend">
+          <div class="input-group-text">@</div>
+        </div>
+        <input type="email" class="form-control" id="var_email" placeholder="Seu e-mail" required>
+      </div>
+    </div>
+
+    <div class="form-group">
+      <label for="var_telefone">Telefone</label>
+      <input type="text" class="form-control" id="var_telefone" placeholder="(00) 00000-0000" required>
+    </div>
+
+    <div class="form-group">
+      <label for="var_endereco">Endereço</label>
+      <input type="text" class="form-control" id="var_endereco" placeholder="Rua Exemplo, 123">
+    </div>
+
+    <div class="form-row">
+      <div class="form-group col-md-6">
+        <label for="var_cidade">Cidade</label>
+        <input type="text" class="form-control" id="var_cidade" placeholder="Digite a cidade">
+      </div>
+
+      <div class="form-group col-md-4">
+        <label for="var_uf">Estado</label>
+        <select id="var_uf" class="form-control">
+          <option selected>Escolher...</option>
+          <option>SP</option>
+          <option>RJ</option>
+          <option>MG</option>
+          <option>RS</option>
+        </select>
+      </div>
+
+      <div class="form-group col-md-2">
+        <label for="var_cep">CEP</label>
+        <input type="text" class="form-control" id="var_cep" placeholder="00000-000">
+      </div>
+    </div>
+
+  
+    <h2 class="mt-4">Formação Acadêmica</h2>
+    <div class="form-group">
+      <label for="var_curso">Curso</label>
+      <input type="text" class="form-control" id="var_curso" placeholder="Curso ou graduação">
+    </div>
+
+    <div class="form-group">
+      <label for="var_data">Data de Formação</label>
+      <input type="date" class="form-control" id="var_data" min="1970-01-01" max="2025-01-01" required>
+    </div>
+
+    <div class="form-group">
+      <label for="var_desc">Descrição</label>
+      <textarea class="form-control" id="var_desc" rows="3" placeholder="Digite uma breve descrição aqui..."></textarea>
+    </div>
+
+
+    <h2 class="mt-4">Experiências Profissionais</h2>
+    <div class="form-group">
+      <label for="var_empresa">Empresa</label>
+      <input type="text" class="form-control" id="var_empresa" placeholder="Empresa(s) que trabalhou">
+    </div>
+
+    <div class="form-group">
+      <label for="var_cargo">Cargo</label>
+      <input type="text" class="form-control" id="var_cargo" placeholder="Seu cargo">
+    </div>
+
+    <div class="form-group">
+      <label for="var_data_inicio">Data de Início</label>
+      <input type="date" class="form-control" id="var_data_inicio" min="1970-01-01" max="2025-01-01" required>
+    </div>
+
+    <div class="form-group">
+      <label for="var_data_fim">Data de Conclusão</label>
+      <input type="date" class="form-control" id="var_data_fim" min="1970-01-01" max="2025-01-01" required>
+    </div>
+
+    <div class="form-group">
+      <label for="var_desc_trabalho">Atividades Desenvolvidas</label>
+      <textarea class="form-control" id="var_desc_trabalho" rows="3" placeholder="Descreva aqui..."></textarea>
+    </div>
+
+    <h2 class="mt-4">Habilidades Técnicas</h2>
+    <div class="form-group">
+      <label for="var_hab">Habilidades</label>
+      <textarea class="form-control" id="var_hab" rows="3" placeholder="Separe por vírgulas!"></textarea>
+    </div>
+
+    <div class="form-group">
+      <label for="var_cert">Certificações</label>
+      <input type="file" class="form-control-file" id="var_cert">
+    </div>
+
+
+    <h2 class="mt-4">Objetivos de Trabalho</h2>
+    <div class="form-group">
+      <label for="var_obj">Objetivo</label>
+      <textarea class="form-control" id="var_obj" rows="4" placeholder="Diga com o que quer trabalhar e como..."></textarea>
+    </div>
+
+    <button type="submit" class="btn btn-primary">Enviar</button>
+    <button type="reset" class="btn btn-secondary">Limpar</button>
+
+  </form>
+</div>
+
+
+    </body>
+</html>

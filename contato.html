@@ -1,0 +1,140 @@
+<!DOCTYPE html>
+<html lang="pt-br">
+    <head>
+        <meta charset="UTF-8">
+        <meta name="viewport" content="width=device-width, initial-scale=1.0">
+        <title>Bootstrap - JQuery</title>
+        <link rel="stylesheet" href="https://stackpath.bootstrapcdn.com/bootstrap/4.1.3/css/bootstrap.min.css">
+        <link rel="stylesheet" href="css/estilo.css">
+    </head>
+    <body>
+        <nav class="navbar navbar-expand-lg navbar-dark mb-4" style="background-color: #0f1868;" data-bs-theme="light">
+            <a class="navbar-brand" href="index.html">K&M</a>
+            <button
+                class="navbar-toggler"
+                type="button"
+                data-toggle="collapse"
+                data-target="#navbarNav"
+                aria-controls="navbarNav"
+                aria-expanded="false"
+                aria-label="Alterna navegação"
+            >
+                <span class="navbar-toggler-icon"></span>
+            </button>
+            <div class="collapse navbar-collapse" id="navbarNav">
+                <ul class="navbar-nav">
+                    <li class="nav-item">
+                        <a class="nav-link" href="index.html">Home</a>
+                    </li>
+                    <li class="nav-item">
+                        <a class="nav-link" href="sobre.html">Sobre</a>
+                    </li>
+                    <li class="nav-item active">
+                        <a class="nav-link" href="contato.html">Contato</a>
+                    </li>
+                    <li class="nav-item">
+                    <a class="nav-link" href="campeonatos.html">Campeonatos</a>
+                </li>
+                <li class="nav-item">
+                    <a class="nav-link" href="parceiros.html">Parceiros</a>
+                </li>
+                <li class="nav-item"><a class="nav-link" href="curriculo.html">Currículo</a></li>
+                </ul>
+            </div>
+        </nav>
+
+<nav aria-label="breadcrumb">
+  <ol class="breadcrumb">
+    <li class="breadcrumb-item"><a href="index.html">Home</a></li>
+    <li class="breadcrumb-item"><a href="sobre.html">Sobre</a></li>
+    <li class="breadcrumb-item active" aria-current="page">Contato</li>
+    <li class="breadcrumb-item"><a href="campeonatos.html">Campeonatos</a></li>
+    <li class="breadcrumb-item"><a href="parceiros.html">Parceiros</a></li>
+    <li class="breadcrumb-item"><a href="curriculo.html">Currículo</a></li>
+  </ol>
+</nav>
+
+<div class="container mt-3">
+  <div class="row">
+    <div class="col-sm-12 col-md-6">
+      
+      <form action="" method="post">
+        
+        <!-- Campo Nome -->
+        <div class="form-group">
+          <label for="var_nome">Nome</label>
+          <input type="text" class="form-control" id="var_nome" placeholder="Seu nome" maxlength="100" minlength="10" required>
+        </div>
+        
+        <!-- Campo E-mail -->
+        <div class="form-group">
+          <label for="var_email">E-mail</label>
+          <input type="email" class="form-control" id="var_email" placeholder="Seu email" required>
+        </div>
+        
+        <!-- Data de nascimento -->
+        <div class="form-group">
+          <label for="var_data">Data de nascimento</label>
+          <input type="date" class="form-control" id="var_data" min="1970-01-01" max="2025-01-01" required>
+        </div>
+        
+        <!-- Select Estado -->
+        <div class="form-group">
+          <label for="var_uf">Seu estado</label>
+          <select class="form-control" id="var_uf" required>
+            <option disabled selected>Selecione</option>
+            <option value="SP">São Paulo</option>
+            <option value="MG">Minas Gerais</option>
+            <option value="RJ">Rio de Janeiro</option>
+            <option value="RS">Rio Grande do Sul</option>
+            <option value="BA">Bahia</option>
+          </select>
+        </div>
+        
+        <!-- Estado Civil -->
+        <h6>Estado Civil</h6>
+        <div class="form-check">
+          <input class="form-check-input" type="radio" name="estado_civil" id="solteiro" value="solteiro" checked>
+          <label class="form-check-label" for="solteiro">Solteiro</label>
+        </div>
+        
+        <div class="form-check">
+          <input class="form-check-input" type="radio" name="estado_civil" id="casado" value="casado">
+          <label class="form-check-label" for="casado">Casado</label>
+        </div>
+        
+        <div class="form-check mb-3">
+          <input class="form-check-input" type="radio" name="estado_civil" id="viuvo" value="viuvo">
+          <label class="form-check-label" for="viuvo">Viúvo</label>
+        </div>
+
+        <!-- Mensagem -->
+        <div class="form-group">
+          <label for="var_msg">Mensagem</label>
+          <textarea class="form-control" id="var_msg" rows="3" placeholder="Digite sua mensagem"></textarea>
+        </div>
+        
+        <!-- Checkbox -->
+        <div class="form-check mb-3">
+          <input class="form-check-input" type="checkbox" value="sim" id="var_novidades">
+          <label class="form-check-label" for="var_novidades">
+            Receber novidades por email
+          </label>
+        </div>
+
+        <!-- Botão de envio -->
+        <button type="submit" class="btn btn-primary">Enviar</button>
+        
+      </form>
+    </div>
+
+    <div class="col-sm-12 col-md-6">
+        <iframe src="https://www.google.com/maps/embed?pb=!1m18!1m12!1m3!1d3665.331043051013!2d-47.300299225934765!3d-23.26741805085661!2m3!1f0!2f0!3f0!3m2!1i1024!2i768!4f13.1!3m3!1m2!1s0x94cf5004ad7c8563%3A0xdae5d48d181f013b!2sAcademia%20Taekwondo%20Itu.!5e0!3m2!1spt-BR!2sbr!4v1756128887280!5m2!1spt-BR!2sbr" width="100%" height="300" style="border:0;" allowfullscreen="" loading="lazy" referrerpolicy="no-referrer-when-downgrade"></iframe>
+    </div>
+
+  </div>
+</div>
+
+
+    </body>
+</html>
